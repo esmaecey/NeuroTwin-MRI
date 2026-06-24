@@ -1,0 +1,20 @@
+1) Klasöre gir:
+cd beyin_mr_dijital_ikiz_projesi
+
+2) Sanal ortam oluştur:
+python -m venv .venv
+
+3) Sanal ortamı aç:
+Windows:
+.venv\Scripts\activate
+
+Linux/macOS:
+source .venv/bin/activate
+
+4) Paketleri kur:
+pip install -r requirements.txt
+
+5) Uygulamayı çalıştır:
+streamlit run app.py
+
+6) Tarayıcı açılınca sol menüden "Demo veriyi kullan" seçili kalsın.
